@@ -1,0 +1,9 @@
+python-dotenv
+pandas
+scikit-learn
+torch
+joblib
+supabase
+google-api-python-client
+Flask
+numpy
